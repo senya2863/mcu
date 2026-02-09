@@ -1,0 +1,14 @@
+# Target labels
+ picotoolBuild
+# Source files and their labels
+/home/ksenya/Repositories/pico/mcu/01-blink/build/CMakeFiles/picotoolBuild
+/home/ksenya/Repositories/pico/mcu/01-blink/build/CMakeFiles/picotoolBuild.rule
+/home/ksenya/Repositories/pico/mcu/01-blink/build/CMakeFiles/picotoolBuild-complete.rule
+/home/ksenya/Repositories/pico/mcu/01-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule
+/home/ksenya/Repositories/pico/mcu/01-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule
+/home/ksenya/Repositories/pico/mcu/01-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule
+/home/ksenya/Repositories/pico/mcu/01-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule
+/home/ksenya/Repositories/pico/mcu/01-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule
+/home/ksenya/Repositories/pico/mcu/01-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule
+/home/ksenya/Repositories/pico/mcu/01-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule
+/home/ksenya/Repositories/pico/mcu/01-blink/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule
